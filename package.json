@@ -1,6 +1,6 @@
 {
   "name": "slate-paymos",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-runtime-dependency TypeScript Slate editor plugin (withPaymos), custom Paymos checkout/status/asset/problem void elements, XSS-safe HTML/Markdown serializers, O(N) secret redactor, and Node.js BFF HMAC-SHA256 & webhook server suite for Paymos custodial crypto payment processing.",
   "type": "module",
   "license": "MIT",
